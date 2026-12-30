@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Hitesh Choudhary — Developer educator teaching code to 2M+ developers on YouTube, Udemy, and live cohorts. Builder of FreeAPI, RequestKit, iTiType, and more."
+  />
+  <title>Hitesh Choudhary — Developer Educator &amp; Builder</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Hitesh Choudhary Home">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-text">hitesh<span class="brand-accent">.dev</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#channels" class="nav-link" data-section="channels">Channels</a></li>
+          <li><a href="#learning" class="nav-link" data-section="learning">Learn</a></li>
+          <li><a href="#products" class="nav-link" data-section="products">Products</a></li>
+          <li><a href="#infrastructure" class="nav-link" data-section="infrastructure">Open Source</a></li>
+          <li><a href="#footer" class="nav-link" data-section="footer">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://www.youtube.com/@chaiaurcode"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-sm btn-primary desktop-cta"
+        >
+          Watch YouTube
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer-backdrop" id="mobile-backdrop" hidden></div>
+    <nav
+      class="mobile-drawer"
+      id="mobile-drawer"
+      aria-label="Mobile navigation"
+      hidden
+    >
+      <div class="mobile-drawer-header">
+        <span class="brand-text">Navigation</span>
+        <button
+          type="button"
+          class="icon-btn"
+          id="menu-close"
+          aria-label="Close navigation menu"
+        >
+          &#x2715;
+        </button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#hero" class="mobile-nav-link">Overview</a></li>
+        <li><a href="#channels" class="mobile-nav-link">Two Channels</a></li>
+        <li><a href="#learning" class="mobile-nav-link">Learn Your Way</a></li>
+        <li><a href="#products" class="mobile-nav-link">Products</a></li>
+        <li><a href="#infrastructure" class="mobile-nav-link">Infrastructure &amp; API</a></li>
+        <li><a href="#footer" class="mobile-nav-link">Sponsorships &amp; Links</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a
+          href="https://www.youtube.com/@chaiaurcode"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-block"
+        >
+          Watch on YouTube
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Hero Section -->
+    <section class="section hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="credibility-row" aria-label="Career highlights">
+            <span class="pill pill-accent">Former CTO</span>
+            <span class="pill">Sold 2 startups</span>
+            <span class="pill">Former Sr. Director at PW</span>
+          </div>
+
+          <h1 class="hero-title">Hitesh Choudhary</h1>
+          <p class="hero-subtitle">
+            2M+ developers learn with me. Teaching code on YouTube, Udemy and live cohorts.
+          </p>
+          <p class="hero-bio">
+            A coding educator who has travelled to 45 countries, breaking down complex systems over a cup of chai.
+            Two YouTube channels, 2.5K+ videos, and products used by thousands of engineers worldwide.
+          </p>
+
+          <div class="hero-ctas">
+            <a
+              href="https://www.youtube.com/@chaiaurcode"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Watch on YouTube
+            </a>
+            <a href="#products" class="btn btn-secondary">
+              See what I build
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-showcase reveal" aria-label="Creator studio status and links">
+          <div class="showcase-card">
+            <div class="showcase-topbar">
+              <span class="live-badge">
+                <span class="live-dot" aria-hidden="true"></span>
+                Publishing <span class="mono" id="publishing-timer">02:14:14</span>
+              </span>
+              <span class="mono muted-tag">studio-runner :: main</span>
+            </div>
+
+            <div class="showcase-frame">
+              <div class="terminal-header">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-amber"></span>
+                <span class="dot dot-green"></span>
+                <span class="terminal-title mono">chai-session.ts</span>
+              </div>
+              <pre class="code-block mono"><code><span class="tok-kw">const</span> educator = {
+  name: <span class="tok-str">"Hitesh Choudhary"</span>,
+  reach: <span class="tok-str">"2M+ developers"</span>,
+  countriesVisited: <span class="tok-num">45</span>,
+  videosPublished: <span class="tok-num">2500</span>,
+  fuel: <span class="tok-str">"Masala Chai"</span>,
+  stack: [<span class="tok-str">"Full Stack"</span>, <span class="tok-str">"GenAI"</span>, <span class="tok-str">"DevOps"</span>]
+};</code></pre>
+            </div>
+
+            <div class="showcase-stats">
+              <div class="stat-item">
+                <span class="stat-value">2M+</span>
+                <span class="stat-label">Learners</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">2.5K+</span>
+                <span class="stat-label">Videos</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">45</span>
+                <span class="stat-label">Countries</span>
+              </div>
+            </div>
+
+            <div class="social-strip" aria-label="Social and sponsorship links">
+              <a
+                href="https://www.youtube.com/@chaiaurcode"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip"
+              >
+                <span class="chip-dot chip-amber" aria-hidden="true"></span>
+                Chai aur Code (Hindi)
+              </a>
+              <a
+                href="https://www.youtube.com/@HiteshCodeLab"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip"
+              >
+                <span class="chip-dot chip-sky" aria-hidden="true"></span>
+                Hitesh Choudhary (English)
+              </a>
+              <a
+                href="https://www.instagram.com/hiteshchoudharyofficial/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-chip"
+              >
+                Instagram
+              </a>
+              <button
+                type="button"
+                class="social-chip copy-trigger"
+                data-copy="team@hiteshchoudhary.com"
+                data-toast="Sponsorship email copied!"
+              >
+                team@hiteshchoudhary.com
+              </button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Two Channels Showcase -->
+    <section class="section" id="channels">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow mono">01 // YOUTUBE CHANNELS</p>
+            <h2 class="section-title">Two channels. Hindi and English.</h2>
+            <p class="section-desc">
+              Whether you prefer learning in conversational Hindi with chai or crisp English, the engineering depth stays identical.
+            </p>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter channels by language">
+            <button type="button" class="filter-btn is-active" data-channel-filter="all" aria-pressed="true">
+              All
+            </button>
+            <button type="button" class="filter-btn" data-channel-filter="hindi" aria-pressed="false">
+              Hindi Focus
+            </button>
+            <button type="button" class="filter-btn" data-channel-filter="english" aria-pressed="false">
+              English Focus
+            </button>
+          </div>
+        </div>
+
+        <div class="channels-grid">
+          <article class="card channel-card reveal" data-lang="hindi">
+            <div class="card-top">
+              <span class="lang-badge lang-hindi">HINDI</span>
+              <span class="mono muted-tag">@chaiaurcode</span>
+            </div>
+            <h3 class="card-title">Chai aur Code</h3>
+            <p class="card-desc">
+              Deep-dive Hindi series on full stack engineering, system design, Docker &amp; DevOps, and production AI workflows—explained from first principles.
+            </p>
+            <div class="stat-pills">
+              <span class="pill">650K+ Subscribers</span>
+              <span class="pill">550+ Videos</span>
+              <span class="pill">Full Stack &amp; AI</span>
+            </div>
+            <ul class="topic-list">
+              <li>Complete JavaScript, React &amp; Next.js series</li>
+              <li>Backend architecture, System Design &amp; Redis</li>
+              <li>DevOps, Docker, Kubernetes &amp; GenAI cohorts</li>
+            </ul>
+            <div class="card-footer">
+              <a
+                href="https://www.youtube.com/@chaiaurcode"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm"
+              >
+                Visit @chaiaurcode &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="card channel-card reveal" data-lang="english">
+            <div class="card-top">
+              <span class="lang-badge lang-english">ENGLISH</span>
+              <span class="mono muted-tag">@HiteshCodeLab</span>
+            </div>
+            <h3 class="card-title">Hitesh Choudhary</h3>
+            <p class="card-desc">
+              Same teacher, same depth—built for a global developer audience. Focused on clean code, backend engineering, cloud infrastructure, and career craft.
+            </p>
+            <div class="stat-pills">
+              <span class="pill">950K+ Subscribers</span>
+              <span class="pill">1,900+ Videos</span>
+              <span class="pill">Global Audience</span>
+            </div>
+            <ul class="topic-list">
+              <li>Production Node.js, Python &amp; TypeScript builds</li>
+              <li>Cloud deployments, APIs &amp; developer tooling</li>
+              <li>Engineering mindset &amp; real-world architecture</li>
+            </ul>
+            <div class="card-footer">
+              <a
+                href="https://www.youtube.com/@HiteshCodeLab"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm"
+              >
+                Visit English Channel &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Learning Paths / Teaching Section -->
+    <section class="section" id="learning">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow mono">02 // CURRICULUM &amp; TRACKS</p>
+            <h2 class="section-title">Learn your way.</h2>
+            <p class="section-desc">
+              Pick the format that fits your schedule: interactive live cohorts, self-paced Udemy deep dives, or free community tools.
+            </p>
+          </div>
+        </div>
+
+        <!-- Accessible Tabs -->
+        <div class="tabs-bar reveal" role="tablist" aria-label="Learning paths">
+          <button
+            type="button"
+            class="tab-btn is-active"
+            role="tab"
+            id="tab-cohorts"
+            aria-selected="true"
+            aria-controls="panel-cohorts"
+          >
+            Live Cohorts
+          </button>
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-udemy"
+            aria-selected="false"
+            aria-controls="panel-udemy"
+          >
+            Udemy Courses
+          </button>
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-community"
+            aria-selected="false"
+            aria-controls="panel-community"
+          >
+            Community &amp; Free Tools
+          </button>
+        </div>
+
+        <!-- Panel 1: Live Cohorts -->
+        <div
+          class="tab-panel"
+          id="panel-cohorts"
+          role="tabpanel"
+          aria-labelledby="tab-cohorts"
+        >
+          <div class="cohort-layout">
+            <div class="cards-grid cards-grid-3">
+              <article class="card">
+                <div class="card-top">
+                  <span class="tag tag-amber">chaicode.com</span>
+                  <span class="badge-effort mono">16 Weeks · Live</span>
+                </div>
+                <h3 class="card-title">Full Stack Web Dev</h3>
+                <p class="card-desc">
+                  HTML/CSS to React, Next.js, Node.js, PostgreSQL, and production deployments with weekly code reviews.
+                </p>
+              </article>
+
+              <article class="card">
+                <div class="card-top">
+                  <span class="tag tag-amber">chaicode.com</span>
+                  <span class="badge-effort mono">10 Weeks · Live</span>
+                </div>
+                <h3 class="card-title">GenAI &amp; Agentic Systems</h3>
+                <p class="card-desc">
+                  Build RAG pipelines, tool-calling agents, eval harnesses, and multi-agent workflows in Python &amp; TypeScript.
+                </p>
+              </article>
+
+              <article class="card">
+                <div class="card-top">
+                  <span class="tag tag-amber">chaicode.com</span>
+                  <span class="badge-effort mono">12 Weeks · Live</span>
+                </div>
+                <h3 class="card-title">DevOps &amp; Cloud Native</h3>
+                <p class="card-desc">
+                  Linux internals, Docker, Kubernetes, CI/CD pipelines, Terraform, and observability on real cloud clusters.
+                </p>
+              </article>
+            </div>
+
+            <aside class="card preview-card" aria-label="Live class code preview">
+              <div class="card-top">
+                <span class="live-badge">
+                  <span class="live-dot" aria-hidden="true"></span>
+                  Live Class Preview
+                </span>
+                <span class="mono muted-tag">express-rate-limit.ts</span>
+              </div>
+              <pre class="code-block mono"><code><span class="tok-kw">export const</span> authGuard = (req, res, next) =&gt; {
+  <span class="tok-kw">const</span> token = req.headers.authorization?.split(<span class="tok-str">" "</span>)[<span class="tok-num">1</span>];
+  <span class="tok-kw">if</span> (!token) <span class="tok-kw">return</span> res.status(<span class="tok-num">401</span>).json({ ok: <span class="tok-num">false</span> });
+
+  req.user = verifyJwt(token);
+  next();
+};</code></pre>
+              <p class="preview-note">
+                Every cohort session ships real backend code, peer reviews, and weekend doubt-clearing rooms on chaicode.com.
+              </p>
+            </aside>
+          </div>
+        </div>
+
+        <!-- Panel 2: Udemy Courses -->
+        <div
+          class="tab-panel"
+          id="panel-udemy"
+          role="tabpanel"
+          aria-labelledby="tab-udemy"
+          hidden
+        >
+          <div class="cards-grid cards-grid-3">
+            <article class="card">
+              <div class="card-top">
+                <span class="tag tag-sky">Web Dev</span>
+                <span class="badge-effort mono">85+ Hours</span>
+              </div>
+              <h3 class="card-title">Complete Web Development</h3>
+              <p class="card-desc">
+                End-to-end modern web engineering covering CSS Grid, JavaScript internals, React, Node.js, and MongoDB.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="tag tag-emerald">DevOps</span>
+                <span class="badge-effort mono">24 Hours</span>
+              </div>
+              <h3 class="card-title">Docker &amp; Kubernetes</h3>
+              <p class="card-desc">
+                Containerize microservices, write multi-stage builds, orchestrate pods, and manage ingress in production.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="tag tag-amber">Python</span>
+                <span class="badge-effort mono">50 Projects</span>
+              </div>
+              <h3 class="card-title">Python 50 Projects</h3>
+              <p class="card-desc">
+                Hands-on Python mastery through CLI tools, automation scripts, APIs, and data utilities.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="tag tag-sky">Backend</span>
+                <span class="badge-effort mono">32 Hours</span>
+              </div>
+              <h3 class="card-title">Node.js Production</h3>
+              <p class="card-desc">
+                Streams, event loop, Express/Fastify architecture, authentication, caching, and scalable REST APIs.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="tag tag-amber">AI</span>
+                <span class="badge-effort mono">28 Hours</span>
+              </div>
+              <h3 class="card-title">GenAI &amp; Agentic AI</h3>
+              <p class="card-desc">
+                Prompt engineering, embeddings, vector databases, LangGraph-style agents, and production guardrails.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="tag tag-sky">Frontend</span>
+                <span class="badge-effort mono">40 Hours</span>
+              </div>
+              <h3 class="card-title">React &amp; Next.js</h3>
+              <p class="card-desc">
+                Server components, state patterns, caching strategies, and full-stack Next.js App Router applications.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="tag tag-emerald">Core CS</span>
+                <span class="badge-effort mono">36 Hours</span>
+              </div>
+              <h3 class="card-title">Data Structures &amp; Algorithms</h3>
+              <p class="card-desc">
+                Arrays, trees, graphs, dynamic programming, and interview problem-solving patterns taught intuitively.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 3: Community & Free Tools -->
+        <div
+          class="tab-panel"
+          id="panel-community"
+          role="tabpanel"
+          aria-labelledby="tab-community"
+          hidden
+        >
+          <div class="cards-grid cards-grid-2">
+            <article class="card">
+              <div class="card-top">
+                <span class="tag tag-emerald">Free Platform</span>
+                <span class="badge-effort mono">Mentorship</span>
+              </div>
+              <h3 class="card-title">MasterJi</h3>
+              <p class="card-desc">
+                Community-driven assignment reviews, peer code feedback, and structured developer challenges.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="tag tag-sky">Practice</span>
+                <span class="badge-effort mono">150+ Problems</span>
+              </div>
+              <h3 class="card-title">DSA Prep</h3>
+              <p class="card-desc">
+                Curated problem sheets with video walkthroughs, complexity breakdowns, and pattern checklists.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="tag tag-amber">Interactive</span>
+                <span class="badge-effort mono">Browser Labs</span>
+              </div>
+              <h3 class="card-title">Coding Labs</h3>
+              <p class="card-desc">
+                Zero-setup practice sandboxes for JavaScript, Python, SQL, and Git workflows.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="tag tag-emerald">Open Source</span>
+                <span class="badge-effort mono">UI Kit</span>
+              </div>
+              <h3 class="card-title">ChaiUI</h3>
+              <p class="card-desc">
+                Lightweight, copy-paste accessible UI primitives and developer-friendly component patterns.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Shipping / Products Section -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow mono">03 // SHIPPED SOFTWARE</p>
+            <h2 class="section-title">Products used by thousands.</h2>
+            <p class="section-desc">
+              Tools built to solve real creator and developer bottlenecks—from voice-to-text and camera utilities to API testing. Click any product for specs.
+            </p>
+          </div>
+        </div>
+
+        <div class="cards-grid cards-grid-3">
+          <article class="card product-card reveal" data-product="ititype">
+            <div class="card-top">
+              <span class="tag tag-amber">macOS / Desktop</span>
+              <span class="mono muted-tag">Voice AI</span>
+            </div>
+            <h3 class="card-title">iTiType</h3>
+            <p class="card-desc">
+              Fast, local-first voice typing utility that turns natural speech into clean, formatted text in any editor.
+            </p>
+            <button type="button" class="btn btn-secondary btn-sm product-open-btn" data-product="ititype">
+              Inspect Specs &rarr;
+            </button>
+          </article>
+
+          <article class="card product-card reveal" data-product="vcam">
+            <div class="card-top">
+              <span class="tag tag-sky">macOS</span>
+              <span class="mono muted-tag">Virtual Camera</span>
+            </div>
+            <h3 class="card-title">VCam</h3>
+            <p class="card-desc">
+              Low-latency macOS virtual camera with crisp framing, LUT presets, and zero-bloat controls for live coding streams.
+            </p>
+            <button type="button" class="btn btn-secondary btn-sm product-open-btn" data-product="vcam">
+              Inspect Specs &rarr;
+            </button>
+          </article>
+
+          <article class="card product-card reveal" data-product="dualshot">
+            <div class="card-top">
+              <span class="tag tag-emerald">iOS / Creator</span>
+              <span class="mono muted-tag">Reels Camera</span>
+            </div>
+            <h3 class="card-title">DualShot</h3>
+            <p class="card-desc">
+              Simultaneous front-and-rear reels camera built for technical creators recording demos and commentary in one take.
+            </p>
+            <button type="button" class="btn btn-secondary btn-sm product-open-btn" data-product="dualshot">
+              Inspect Specs &rarr;
+            </button>
+          </article>
+
+          <article class="card product-card reveal" data-product="inapp">
+            <div class="card-top">
+              <span class="tag tag-sky">Web / Mobile</span>
+              <span class="mono muted-tag">Deep Links</span>
+            </div>
+            <h3 class="card-title">inApp</h3>
+            <p class="card-desc">
+              Smart deep-linking router that opens YouTube, GitHub, and mobile apps directly instead of trapped in-app browsers.
+            </p>
+            <button type="button" class="btn btn-secondary btn-sm product-open-btn" data-product="inapp">
+              Inspect Specs &rarr;
+            </button>
+          </article>
+
+          <article class="card product-card reveal" data-product="requestkit">
+            <div class="card-top">
+              <span class="tag tag-amber">Cross-Platform</span>
+              <span class="mono muted-tag">API Client</span>
+            </div>
+            <h3 class="card-title">RequestKit</h3>
+            <p class="card-desc">
+              Git-friendly, lightweight API client for inspecting REST, GraphQL, and WebSocket endpoints without heavy sign-ins.
+            </p>
+            <button type="button" class="btn btn-secondary btn-sm product-open-btn" data-product="requestkit">
+              Inspect Specs &rarr;
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Infrastructure & Open Source Section -->
+    <section class="section" id="infrastructure">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow mono">04 // OPEN SOURCE &amp; INFRASTRUCTURE</p>
+            <h2 class="section-title">FreeAPI &amp; Self-Hosted Runners.</h2>
+            <p class="section-desc">
+              Test realistic REST endpoints right here in the browser, or inspect the self-hosted Codebox deployment runner matrix.
+            </p>
+          </div>
+        </div>
+
+        <div class="infra-grid">
+          <!-- FreeAPI Interactive Explorer -->
+          <div class="card infra-panel reveal">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">FreeAPI Endpoint Explorer</h3>
+                <p class="muted-text">Click any endpoint and hit "Try Response" to inspect mock JSON.</p>
+              </div>
+              <span class="pill pill-emerald mono">api.freeapi.app</span>
+            </div>
+
+            <div class="endpoint-list" role="list">
+              <button type="button" class="endpoint-item is-active" data-endpoint="randomusers">
+                <span class="method-badge mono">GET</span>
+                <span class="endpoint-path mono">/api/v1/public/randomusers</span>
+              </button>
+              <button type="button" class="endpoint-item" data-endpoint="quotes">
+                <span class="method-badge mono">GET</span>
+                <span class="endpoint-path mono">/api/v1/public/quotes</span>
+              </button>
+              <button type="button" class="endpoint-item" data-endpoint="login">
+                <span class="method-badge mono">POST</span>
+                <span class="endpoint-path mono">/api/v1/users/login</span>
+              </button>
+              <button type="button" class="endpoint-item" data-endpoint="products">
+                <span class="method-badge mono">GET</span>
+                <span class="endpoint-path mono">/api/v1/public/products</span>
+              </button>
+              <button type="button" class="endpoint-item" data-endpoint="todos">
+                <span class="method-badge mono">GET</span>
+                <span class="endpoint-path mono">/api/v1/todos</span>
+              </button>
+            </div>
+
+            <div class="api-controls">
+              <button type="button" class="btn btn-primary btn-sm" id="try-response-btn">
+                Try Response
+              </button>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm"
+                id="copy-api-btn"
+              >
+                Copy JSON
+              </button>
+              <div class="api-meta mono" id="api-meta">
+                <span class="status-pill status-ok">200 OK</span>
+                <span class="latency-pill">24 ms</span>
+              </div>
+            </div>
+
+            <pre class="code-block api-output mono" id="api-output" aria-live="polite"><code>{
+  "statusCode": 200,
+  "message": "Click 'Try Response' to test the selected FreeAPI endpoint."
+}</code></pre>
+          </div>
+
+          <!-- Codebox / Self-hosted Runner Status Card -->
+          <div class="card infra-panel reveal">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">Codebox Runner Matrix</h3>
+                <p class="muted-text">Self-hosted container environments &amp; quick CLI snippets.</p>
+              </div>
+              <span class="pill mono">4 / 4 Healthy</span>
+            </div>
+
+            <div class="runner-table" role="table" aria-label="Self-hosted environment status">
+              <div class="runner-row" role="row">
+                <div class="runner-env" role="cell">
+                  <span class="status-dot dot-green" aria-hidden="true"></span>
+                  <span class="mono">app_prod</span>
+                </div>
+                <span class="runner-region mono" role="cell">blr-node-01</span>
+                <span class="runner-uptime mono" role="cell">99.98%</span>
+                <button
+                  type="button"
+                  class="btn-copy-mini mono copy-trigger"
+                  data-copy="codebox deploy --env app_prod --zero-downtime"
+                  data-toast="Copied app_prod deploy command!"
+                  aria-label="Copy app_prod deploy snippet"
+                >
+                  Copy CLI
+                </button>
+              </div>
+
+              <div class="runner-row" role="row">
+                <div class="runner-env" role="cell">
+                  <span class="status-dot dot-green" aria-hidden="true"></span>
+                  <span class="mono">app_staging</span>
+                </div>
+                <span class="runner-region mono" role="cell">blr-node-02</span>
+                <span class="runner-uptime mono" role="cell">99.95%</span>
+                <button
+                  type="button"
+                  class="btn-copy-mini mono copy-trigger"
+                  data-copy="codebox logs --env app_staging --tail 100"
+                  data-toast="Copied app_staging logs command!"
+                  aria-label="Copy app_staging logs snippet"
+                >
+                  Copy CLI
+                </button>
+              </div>
+
+              <div class="runner-row" role="row">
+                <div class="runner-env" role="cell">
+                  <span class="status-dot dot-amber" aria-hidden="true"></span>
+                  <span class="mono">analytics</span>
+                </div>
+                <span class="runner-region mono" role="cell">eu-central-1</span>
+                <span class="runner-uptime mono" role="cell">99.91%</span>
+                <button
+                  type="button"
+                  class="btn-copy-mini mono copy-trigger"
+                  data-copy="codebox metrics --service analytics --window 24h"
+                  data-toast="Copied analytics metrics command!"
+                  aria-label="Copy analytics metrics snippet"
+                >
+                  Copy CLI
+                </button>
+              </div>
+
+              <div class="runner-row" role="row">
+                <div class="runner-env" role="cell">
+                  <span class="status-dot dot-green" aria-hidden="true"></span>
+                  <span class="mono">preview</span>
+                </div>
+                <span class="runner-region mono" role="cell">ephemeral-pr</span>
+                <span class="runner-uptime mono" role="cell">100.0%</span>
+                <button
+                  type="button"
+                  class="btn-copy-mini mono copy-trigger"
+                  data-copy="codebox preview --pr 412 --ttl 6h"
+                  data-toast="Copied preview PR command!"
+                  aria-label="Copy preview PR snippet"
+                >
+                  Copy CLI
+                </button>
+              </div>
+            </div>
+
+            <div class="snippet-box">
+              <div class="snippet-header">
+                <span class="mono muted-tag">Bootstrap Self-Hosted Runner</span>
+                <button
+                  type="button"
+                  class="btn-copy-mini mono copy-trigger"
+                  data-copy="curl -fsSL https://codebox.dev/install.sh | sh && codebox up"
+                  data-toast="Bootstrap command copied!"
+                >
+                  Copy
+                </button>
+              </div>
+              <pre class="code-block mono"><code>curl -fsSL https://codebox.dev/install.sh | sh &amp;&amp; codebox up</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="brand">
+            <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+            <span class="brand-text">hitesh<span class="brand-accent">.dev</span></span>
+          </a>
+          <p class="footer-bio">
+            Teaching code with clarity, real-world engineering, and a hot cup of chai.
+          </p>
+          <button
+            type="button"
+            class="btn btn-secondary btn-sm copy-trigger"
+            data-copy="team@hiteshchoudhary.com"
+            data-toast="Sponsorship email copied to clipboard!"
+          >
+            Copy Sponsorship Email
+          </button>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Channels</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.youtube.com/@chaiaurcode" target="_blank" rel="noopener noreferrer">Chai aur Code (Hindi)</a></li>
+            <li><a href="https://www.youtube.com/@HiteshCodeLab" target="_blank" rel="noopener noreferrer">Hitesh Choudhary (English)</a></li>
+            <li><a href="https://www.instagram.com/hiteshchoudharyofficial/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Learning</h4>
+          <ul class="footer-links">
+            <li><a href="#learning">Live Cohorts (chaicode.com)</a></li>
+            <li><a href="#learning">Udemy Courses</a></li>
+            <li><a href="#learning">MasterJi &amp; DSA Prep</a></li>
+            <li><a href="#learning">ChaiUI</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Products &amp; OSS</h4>
+          <ul class="footer-links">
+            <li><a href="#products">iTiType &amp; VCam</a></li>
+            <li><a href="#products">DualShot &amp; inApp</a></li>
+            <li><a href="#products">RequestKit</a></li>
+            <li><a href="#infrastructure">FreeAPI Explorer</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Hitesh Choudhary Portfolio Concept. Built strictly with vanilla HTML5, CSS3, and JavaScript (no frameworks or build tools).</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Modal / Drawer Preview -->
+  <div class="modal-backdrop" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="tag tag-amber" id="modal-platform">Platform</span>
+          <h3 class="modal-title" id="modal-title">Product Name</h3>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close product preview">
+          &#x2715;
+        </button>
+      </div>
+      <p class="modal-desc" id="modal-desc"></p>
+      <div class="modal-specs" id="modal-specs"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary btn-sm" id="modal-copy-btn">
+          Copy CLI / Share Link
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" id="modal-done-btn">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="toast-message">Copied to clipboard!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
